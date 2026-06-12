@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Login Page -->
+
+    <div id="loginPage">
+
+        <h1>Admin Login</h1>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Username">
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password">
+
+        <button id="loginBtn">
+            Login
+        </button>
+
+        <p id="loginMsg"></p>
+
+    </div>
+
+    <!-- Dashboard -->
+
+    <div id="dashboard" style="display:none;">
+
+        <h1>Advanced Admin Analytics Dashboard</h1>
+
+        <div class="card" id="dailyRevenue"></div>
+
+        <div class="card" id="weeklyRevenue"></div>
+
+        <div class="card" id="monthlyRevenue"></div>
+
+        <div class="card" id="popularMovie"></div>
+
+        <div class="card" id="busiestTheater"></div>
+
+        <div class="card" id="peakHour"></div>
+
+        <div class="card" id="cancellationRate"></div>
+
+        <button id="logoutBtn">
+            Logout
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

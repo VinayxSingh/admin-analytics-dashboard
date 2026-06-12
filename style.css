@@ -1,0 +1,32 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align:center;
+    margin-top:40px;
+}
+
+input{
+    display:block;
+    margin:10px auto;
+    padding:10px;
+    width:220px;
+}
+
+button{
+    padding:10px 20px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.card{
+    width:350px;
+    margin:15px auto;
+    padding:20px;
+    background:#f2f2f2;
+    border-radius:10px;
+    font-weight:bold;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+#loginMsg{
+    color:red;
+}
